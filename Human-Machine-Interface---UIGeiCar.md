@@ -7,6 +7,10 @@ The first one, named UIGeiCar - cible, is used for the following car. This app l
 The second one, named UIGeiCar_Cible, is used for the leading car. This is the most basic app because we just control the speed and the wheels of the car. There is also some information about the car.
 
 
+***
+
+
 ### Data exchange between HMI and the server
 
-To display all the information on the app, we need to send from the python server these information to the APP. 
+To display all the information on the app, we need to send from the python server these information to the APP. Using this server, we need to have some label to know which data is send and receive. 
+
