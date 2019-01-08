@@ -13,4 +13,10 @@ The second one, named UIGeiCar_Cible, is used for the leading car. This is the m
 ### Data exchange between HMI and the server
 
 To display all the information on the app, we need to send from the python server these information to the APP. Using this server, we need to have some label to know which data is send and receive. 
+The different label are the next : 
+
+- "YAW", "PIT", "ROL" : 
+- "LID" : 
+- "ERR" : with 
+
 
