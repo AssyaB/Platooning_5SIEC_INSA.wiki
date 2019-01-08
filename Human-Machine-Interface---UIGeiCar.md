@@ -3,10 +3,11 @@
 Based on the project pehladik/geicar (GitHub project), we are building an application under Visual Studio 2017 in order to control the system. This application will be improved during the development of the project.
 
 This application is divided in two application similar.  
-The first one, named UIGeiCar - cible, is used for the following car. This app let the users the choice to connect in platooning with another car and have some information about it.
-![](https://github.com/AssyaB/Platooning_5SIEC_INSA/blob/master/Wiki/APP/app_cible.PNG)
+The first one, named UIGeiCar - Nairobi, is used for the following car. This app let the users the choice to connect in platooning with another car and have some information about it.
+![](https://github.com/AssyaB/Platooning_5SIEC_INSA/blob/master/Wiki/APP/app_source.PNG)
 
 The second one, named UIGeiCar_Cible, is used for the leading car. This is the most basic app because we just control the speed and the wheels of the car. There is also some information about the car.
+![](https://github.com/AssyaB/Platooning_5SIEC_INSA/blob/master/Wiki/APP/app_cible.PNG)
 
 
 ***
