@@ -15,8 +15,13 @@ The second one, named UIGeiCar_Cible, is used for the leading car. This is the m
 To display all the information on the app, we need to send from the python server these information to the APP. Using this server, we need to have some label to know which data is send and receive. 
 The different label are the next : 
 
-- "YAW", "PIT", "ROL" : 
-- "LID" : 
-- "ERR" : with 
+- "YAW", "PIT", "ROL" : data of yaw, pitch and roll
+- "LID" : distance in mm of the car ahead
+- "ERR" : info about an obstacle or the loss of the car ahead
+- "UFL", "UFC", "UFR", "URL", "URC", "URR" : data from all the Ultra-Sonic sensors
+- "POS" : position of the steering wheel
+- "BAT" : level of the battery
+- "SWL", "SWR" : speed of the rear wheels
 
 
+***
